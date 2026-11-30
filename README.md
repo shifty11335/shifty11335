@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 - 😄 I like static websites and have a hugo netlify cms project in order to use a Github account as a backend
 - 🌱 Currently I am focussing more on offline topics and experiments about Linux and Networking
 
-My one public project [hugo netlify cms](https://github.com/shifty11335/hugo-netlify-cms) here is about:
+My one public project [hugo netlify cms](https://github.com/shifty11335/hugo-netlify-cms) here is using:
 
 <div align="center">
 
