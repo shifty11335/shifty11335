@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 - 😄 I like static websites and have a project with my Github account as a backend
 - 🌱 Currently I am focussing more on offline work about Linux and Networking
 
-My one public project here is about:
+My one public project [hugo netlify cms project](https://github.com/shifty11335/hugo-netlify-cms here is about):
 
 <div align="center">
 
