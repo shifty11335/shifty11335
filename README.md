@@ -15,11 +15,11 @@ Here are some ideas to get you started:
 -->
 ---
 
-### About
+### Hi there 👋
 
-- I work here whenever I need to contribute or publish something
-- I like static websites and have a project with my Github account as a backend
-- Currently I am focussing more on offline work about Linux and Networking
+- 🔭 I work here whenever I need to contribute or publish something
+- 😄 I like static websites and have a project with my Github account as a backend
+- 🌱 Currently I am focussing more on offline work about Linux and Networking
 
 My one public project here is about:
 
