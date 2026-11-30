@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 ### Hi there 👋
 
 - 🔭 I work here whenever I need to contribute or publish something
-- 😄 I like static websites and have a project with my Github account as a backend
+- 😄 I like static websites and have a hugo netlify cms project in order to use a Github account as a backend
 - 🌱 Currently I am focussing more on offline topics and experiments about Linux and Networking
 
 My one public project [hugo netlify cms](https://github.com/shifty11335/hugo-netlify-cms) here is about:
